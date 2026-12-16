@@ -35,7 +35,7 @@ okhttp = "5.5.1"
 retrofit = "3.0.0"
 apollo = "5.2.0"
 apolloCache = "1.0.9"
-coil = "3.6.3"
+coil = "3.7.0"
 
 # --- Test ---
 junit = "4.13.2"
